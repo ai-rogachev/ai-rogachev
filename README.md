@@ -15,6 +15,12 @@ I'm currently expanding my expertise in software architecture, focusing on appli
 - **Industrial Automation** — PLC programming, SCADA systems, equipment monitoring, and industrial communication protocols.
 - **Software Quality** — Unit and integration testing, maintenance, and improvement of existing software systems.
 
+## Engineering Approach
+
+I approach software development as an end-to-end engineering process: understanding the problem, clarifying requirements, evaluating technical options, designing component interactions, and validating the result.
+
+My experience includes working with existing systems, integrating heterogeneous technologies, and making implementation decisions within practical constraints. I aim to balance maintainability, reliability, and delivery requirements rather than treat technology choices in isolation.
+
 ## Technologies & Tools
 
 **Languages:** C++, C#, Python, Delphi
@@ -29,21 +35,24 @@ I'm currently expanding my expertise in software architecture, focusing on appli
 
 **Industrial Automation:** PLC, IEC 61131-3, SCADA
 
-**Architecture & Infrastructure:** C4 Model, ADR, Microservices, Kafka, Docker, Kubernetes, Helm
+**Architecture Practice:** C4 Model, ADR, requirements analysis, IT landscape modeling
+
+**Infrastructure & Distributed Systems (study and practical exercises):** Microservices, Kafka, Docker, Kubernetes, Helm, CI/CD
 
 ## Selected Projects
 
 ### Independent Software Projects
 
+- **[ACZH Learning Tracker](https://github.com/ai-rogachev/ACHZ-Dashboard)** — A local-first PWA for managing learning plans, schedules, progress, and study history. I defined the product concept, UX, requirements, and technical direction, and validated the implementation developed with AI coding agents.
 - **[MyMessenger](https://github.com/ai-rogachev/MyMessenger)** — A C++ client-server messaging application developed to explore TCP networking, custom communication protocols, and modular application design.
 - **[CustomChat](https://github.com/ai-rogachev/CustomChat)** — A real-time chat application with an asynchronous C++ WebSocket server and a React frontend.
 
 ### Software Architecture Practice
 
-Practical projects completed independently as part of the Yandex Practicum Software Architect program.
+Selected practical work completed as part of the Yandex Practicum Software Architect program.
 
-- **[architecture-standart](https://github.com/ai-rogachev/architecture-standart)** — Requirements analysis, stakeholder concerns, IT landscape modeling, architecture decisions (ADR), and architecture roadmap development.
-- **[architecture-cinemaabyss](https://github.com/ai-rogachev/architecture-cinemaabyss)** — Practical implementation of a microservices migration scenario using Strangler Fig, API Gateway, Kafka, Docker, Kubernetes, Helm, and CI/CD.
+- **[architecture-standart](https://github.com/ai-rogachev/architecture-standart)** — An independent architecture exercise covering requirements analysis, stakeholder concerns, IT landscape modeling, architecture decisions (ADR), and roadmap development.
+- **[architecture-cinemaabyss](https://github.com/ai-rogachev/architecture-cinemaabyss)** — A practical exercise based on a predefined microservices migration scenario, covering Strangler Fig, API Gateway, Kafka, Docker, Kubernetes, Helm, and CI/CD.
 
 ### Additional Learning Projects
 
