@@ -43,7 +43,7 @@ My experience includes working with existing systems, integrating heterogeneous 
 
 ### Independent Software Projects
 
-- **[ACZH Learning Tracker](https://github.com/ai-rogachev/ACHZ-Dashboard)** — A local-first PWA for managing learning plans, schedules, progress, and study history. I defined the product concept, UX, requirements, and technical direction, and validated the implementation developed with AI coding agents.
+- **[ACHZ Learning Tracker](https://github.com/ai-rogachev/ACHZ-Dashboard)** — A local-first PWA for managing learning plans, schedules, progress, and study history. I defined the product concept, UX, requirements, and technical direction, and validated the implementation developed with AI coding agents.
 - **[MyMessenger](https://github.com/ai-rogachev/MyMessenger)** — A C++ client-server messaging application developed to explore TCP networking, custom communication protocols, and modular application design.
 - **[CustomChat](https://github.com/ai-rogachev/CustomChat)** — A real-time chat application with an asynchronous C++ WebSocket server and a React frontend.
 
